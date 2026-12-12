@@ -1,8 +1,8 @@
 class Searchads < Formula
   desc "Apple Search Ads CLI"
   homepage "https://github.com/sp-hk2ldn/searchads-cli"
-  url "https://github.com/sp-hk2ldn/searchads-cli/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "e19228ae459e14a0261e9df58856a6a5589a5a196a901cebbc4740976ac28d99"
+  url "https://github.com/sp-hk2ldn/searchads-cli/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "bac1020611811e05c0ff569cec2fa74c87e1b0cb7992f5048ef9c41e18533c84"
   license "MIT"
 
   depends_on "go" => :build
